@@ -2,9 +2,9 @@ Welcome to the Teradata DeAdLock Handler wiki!
 
 How to handle Teradata DEADLOCK/TIMEOUT/Transaction Aborted handling in your software application.
 
-// .Net Core 3.1 LTS
-// Teradata 16.20 Express
-// Teradata .Net Drivers 17.10
+* .Net Core 3.1 LTS
+* Teradata 16.20 Express
+* Teradata .Net Drivers 17.10
 
 According to https://docs.teradata.com/r/Teradata-Database-SQL-Request-and-Transaction-Processing/June-2017/Transaction-Processing/Minimizing-Deadlock Teradata documentation, if such nasty error occurs then developer have to handle them in source code respectfully.
  
