@@ -16,7 +16,7 @@ Not following this instruction might cause early and unnecessary failure.
 
 
 
-Make sure that your home Nuclear Reactor Teradata Express DBMS Server is accessible from planet Pluto your personal development environment. We going to use new Database “DEV” and very simple table “STORAGE1”.
+Make sure that your home Teradata Express DBMS Server is accessible from your personal development environment. We going to use new Database “DEV” and very simple table “STORAGE1”.
  
 
  
