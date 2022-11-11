@@ -1,6 +1,6 @@
-Welcome to the Teradata DeAdLock Handler wiki!
+# How do you want to fail today?
 
-How to handle Teradata DEADLOCK/TIMEOUT/Transaction Aborted handling in your software application.
+**How to handle Teradata DEADLOCK/TIMEOUT/Transaction Aborted handling in your software application.**
 
 * .Net Core 3.1 LTS
 * Teradata 16.20 Express
