@@ -58,7 +58,8 @@ Success on 3rd attempt (3 threads):
 
 ![Sample](https://1click.lv/github/TeradataDeadlock/i10.jpg)
  
-Bottom line: Instead of failing immediately sometimes, we have to retry :)
-Code on Java are very familiar but because of the drivers and platform specific, DBMS Error Code and their handling will be a little bit different, but all main principles and logic are the same.
+Bottom line: Instead of failing immediately sometimes we have to retry :)
+
+Code on Java are very familiar but because of the drivers and platform specific, DBMS Error Code and their handling will be a little bit different, however all main principles and logic are still the same.
 
 Source code (C#) available on https://github.com/KohrAhr/TeradataDeAdLock
