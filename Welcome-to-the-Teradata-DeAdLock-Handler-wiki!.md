@@ -13,7 +13,6 @@ According to https://docs.teradata.com/r/Teradata-Database-SQL-Request-and-Trans
 Not following this instruction might cause early and unnecessary failure.
 
 
-
 Make sure that your home Teradata Express DBMS Server is accessible from your personal development environment. We going to use new Database “DEV” and very simple table “STORAGE1”.
 
 ![Teradata DBMS is running](https://1click.lv/github/TeradataDeadlock/i2.jpg)
@@ -59,8 +58,7 @@ Success on 3rd attempt (3 threads):
 
 ![Sample](https://1click.lv/github/TeradataDeadlock/i10.jpg)
  
-Bottom line: Instead of failing immediately sometimes, we have to retry 
+Bottom line: Instead of failing immediately sometimes, we have to retry :)
 Code on Java are very familiar but because of the drivers and platform specific, DBMS Error Code and their handling will be a little bit different, but all main principles and logic are the same.
 
 Source code (C#) available on https://github.com/KohrAhr/TeradataDeAdLock
-
