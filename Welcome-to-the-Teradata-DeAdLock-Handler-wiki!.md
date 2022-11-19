@@ -38,7 +38,6 @@ As before aThreadId – just for debug purpose.  
 
 Finally, on low level we are handling error on such way. NOTE: A lot of illustrative output for debug purposes and they must be excluded from production release, as well as that count of maximum attempt must be variable:
 
-![Low level error handling](https://1click.lv/github/TeradataDeadlock/i6.jpg)
 
 As usually aThreadId – just for debug purpose.  
 Here is result:
@@ -46,6 +45,8 @@ Success on 3rd attempt (3 threads):
  
 ![Sample](https://1click.lv/github/TeradataDeadlock/i7.jpg)
  
+![Sample](https://1click.lv/github/TeradataDeadlock/i6.jpg)
+
 Lock everything and raise error as usual after 3rd failed attempt:
  
 ![Sample](https://1click.lv/github/TeradataDeadlock/i8.jpg)
